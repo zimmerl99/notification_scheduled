@@ -23,8 +23,8 @@ def send_email(recipient, subject, body, from_email):
 
        #add you ONID Username and password
        #do not add oregonstate.edu to the end of your username
-        username = ("zimmerl")
-        password = ("2112LzLz$&$&onid4")
+        username = ("username")
+        password = ("password")
 
         server.login(username, password)
         server.sendmail(from_email, recipient, message)
